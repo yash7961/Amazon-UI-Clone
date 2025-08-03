@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="nav-logo border">
+          <div class="logo"></div>
+        </div>
+
+        <div class="nav-address border">
+          <p class="add-1">Deliver to</p>
+          <div class="add-icon">
+            <i class="fa-solid fa-location-dot"></i>
+            <p class="add-2">India</p>
+          </div>
+        </div>
+
+        <div class="nav-search-bar">
+          <select name="categories" id="dropdown-categories">
+            <option value="All Departments">All</option>
+            <option value="Arts and Culture">Arts and Crafts</option>
+            <option value="Automotive">Automotive</option>
+            <option value="Beauty & Personal Care">
+              Beauty & Personal Care
+            </option>
+            <option value="Books">Books</option>
+            <option value="Boy's Fashion">Boy's Fashion</option>
+            <option value="Computers">Computers</option>
+            <option value="Electronics">Electronics</option>
+          </select>
+
+          <input placeholder="  Search Amazon" id="search-amazon" />
+          <div class="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+        </div>
+
+        <div class="nav-lang border">
+          <div class="flag"></div>
+          <div>
+            <select name="languages" id="langs-dropdown">
+              <option class="lang-select">English -EN</option>
+              <option class="lang-select">Hindi -H</option>
+              <option class="lang-select">portugues -p</option>
+              <option class="lang-select">espanol -ES</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="nav-signin border">
+          <p class="hello-signin">Hello, sign in</p>
+
+          <div class="container">
+            <div class="Acc-n-lists">Accounts & Lists</div>
+            <select name="accounts dropdown" class="acc-dropdown">
+              <option>Your Account</option>
+              <option>Orders</option>
+              <option>Recommendations</option>
+              <option>Watchlist</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="returns-n-orders border">
+          <p class="returns">Returns</p>
+          <p class="orders">& Orders</p>
+        </div>
+
+        <div class="cart border">
+          <div class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </div>
+
+          <p class="cart-word">Cart</p>
+        </div>
+      </div>
+
+      <div class="nav-bar2">
+        <div class="nav-items">
+          <div class="nav-contents">
+            <div class="menu-icon border">
+              <i class="fa-solid fa-bars"></i>
+              <p class="all">All</p>
+            </div>
+
+            <p class="border">Today's Deals</p>
+            <p class="border">Registry</p>
+            <p class="border">Prime Video</p>
+            <p class="border">Gift Cards</p>
+            <p class="border">Customer Service</p>
+            <p class="border">Sell</p>
+          </div>
+        </div>
+        <div class="nav-right border">
+          <p>Shop Deals in Electronics</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="hero-section">
+      <div class="hero-msg">
+        <p>
+          You are on amazon.com. You can also shop on Amazon India for millions
+          of products with fast local delivery.
+          <a class="anchor" href="https://www.amazon.in/"
+            >Click here to go to amazon.in</a
+          >
+        </p>
+      </div>
+    </div>
+
+    <div class="box-section">
+      <div class="box-inner-sec">
+        <div class="box">
+          <p class="text1">Fashion Wear & Garments</p>
+          <div class="box-img1 image"></div>
+          <p class="text2"><a class="anchor-2" href="#">Shop now</a></p>
+        </div>
+        <div class="box">
+          <p class="text1">Styling and Trimming</p>
+          <div class="box-img2 image"></div>
+          <p class="text2"><a class="anchor-2" href="#">Shop now</a></p>
+        </div>
+        <div class="box">
+          <p class="text1">Interiors & Furniture</p>
+          <div class="box-img3 image"></div>
+          <p class="text2"><a class="anchor-2" href="#">Shop now</a></p>
+        </div>
+        <div class="box">
+          <p class="text1">Latest Smartphones</p>
+          <div class="box-img4 image"></div>
+          <p class="text2"><a class="anchor-2" href="#">Shop now</a></p>
+        </div>
+        <div class="box">
+          <p class="text1">Beauty picks</p>
+          <div class="box-img5 image"></div>
+          <p class="text2"><a class="anchor-2" href="#">Shop now</a></p>
+        </div>
+        <div class="box">
+          <p class="text1">Pet Care</p>
+          <div class="box-img6 image"></div>
+          <p class="text2"><a class="anchor-2" href="#">Shop now</a></p>
+        </div>
+        <div class="box">
+          <p class="text1">New Arrival in Toys</p>
+          <div class="box-img7 image"></div>
+          <p class="text2"><a class="anchor-2" href="#">Shop now</a></p>
+        </div>
+        <div class="box">
+          <p class="text1">Discover Fashion Trends</p>
+          <div class="box-img8 image"></div>
+          <p class="text2"><a class="anchor-2" href="#">Shop now</a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- This below is Outside div of this bottom sign-in sec, I don't know why I named it inside div. OR I may know in future. -->
+    <div class="inside-div">
+      <div class="signin-sec">
+        <p class="recommendations">See personalized recommendations</p>
+        <div class="signin-div">
+          <div class="signin-below">Sign in</div>
+        </div>
+        <p class="newcust">
+          New customer? <a class="anchor-3" href="#">Start here.</a>
+        </p>
+      </div>
+    </div>
+    <footer>
+      <div class="back-to-top">
+        <p>Back to top</p>
+      </div>
+
+      <div class="footer-info">
+        <div class="sec1 sec">
+          <p class="knowus">Get to Know Us</p>
+          <div class="info1">
+            <p class="item">Careers</p>
+            <p class="item">Blog</p>
+            <p class="item">About Amazon</p>
+            <p class="item">Investor Relations</p>
+            <p class="item">Amazon Devices</p>
+            <p class="item">Amazon Science</p>
+          </div>
+        </div>
+
+        <div class="sec2 sec">
+          <p class="knowus">Make Money with Us</p>
+          <div class="info1">
+            <p class="item">Sell products on Amazon</p>
+            <p class="item">Sell on Amazon Bussiness</p>
+            <p class="item">Sell Apps on Amazon</p>
+            <p class="item">Become an Affiliate</p>
+            <p class="item">Advertise your Products</p>
+            <p class="item">Self Publish with Us</p>
+            <p class="item">Host on Amazon Hub</p>
+            <p class="item">See more Make Money with Us</p>
+          </div>
+        </div>
+        <div class="sec3 sec">
+          <p class="knowus">Amazon Payment Products</p>
+          <div class="info1">
+            <p class="item">Amazon Business Card</p>
+            <p class="item">Shop with Points</p>
+            <p class="item">Reload Your Balance</p>
+            <p class="item">Amazon Currency Convertor</p>
+          </div>
+        </div>
+        <div class="sec4 sec">
+          <p class="knowus">Let Us Help you</p>
+          <div class="info1">
+            <p class="item">Amazon and Covid-19</p>
+            <p class="item">Your Account</p>
+            <p class="item">Your Orders</p>
+            <p class="item">Shipping Rates and Policies</p>
+            <p class="item">Returns and Replacements</p>
+            <p class="item">Manage Your Content and Devices</p>
+            <p class="item">Help</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-3">
+        <div class="footer-logo"></div>
+        <div class="grp">
+          <div class="language">
+            <div class="globe">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <p class="eng">English</p>
+            <select name="lang" class="lang2">
+              <option>English</option>
+              <option>Hindi</option>
+            </select>
+          </div>
+
+          <div class="currency">
+            <div class="dollar">
+              <i class="fa-solid fa-dollar-sign"></i>
+            </div>
+            <p class="usd">USD - U.S. Dollar</p>
+          </div>
+
+          <div class="usa-flag">
+            <div class="usa"></div>
+            <p class="us">United States</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="last-footer">
+        <div class="last-inner-footer">
+          <div class="misc">
+            <div class="top-misc">Amazon Music</div>
+            Stream millions of songs
+          </div>
+
+          <div class="misc">
+            <div class="top-misc">Amazon Ads</div>
+            Reach customers wherever they spend their time
+          </div>
+          <div class="misc">
+            <div class="top-misc">6pm</div>
+            Score deals on fashion brands
+          </div>
+          <div class="misc">
+            <div class="top-misc">AbeBooks</div>
+            Books, art & collectibles
+          </div>
+          <div class="misc">
+            <div class="top-misc">ACX</div>
+            Audiobook Publishing Made Easy
+          </div>
+          <div class="misc">
+            <div class="top-misc">Sell on Amazon</div>
+            Start a Selling Account
+          </div>
+          <div class="misc">
+            <div class="top-misc">Veeqo</div>
+            Shipping Software Inventory Management
+          </div>
+          <div class="misc">
+            <div class="top-misc">Amazon Business</div>
+            Everything For Your Business
+          </div>
+          <div class="misc">
+            <div class="top-misc">Amazon Global</div>
+            Ship Orders Internationally
+          </div>
+          <div class="misc">
+            <div class="top-misc">Amazon Web Services</div>
+            Scalable Cloud Computing Services
+          </div>
+          <div class="misc">
+            <div class="top-misc">Audible</div>
+
+            Listen to Books & Original Audio Performances
+          </div>
+          <div class="misc">
+            <div class="top-misc">Box Office Mojo</div>
+            Find Movie Box Office Data
+          </div>
+          <div class="misc">
+            <div class="top-misc">Good Reads</div>
+            Book reviews & recommendations
+          </div>
+          <div class="misc">
+            <div class="top-misc">IMDB</div>
+            Movies, TV & Celebrities
+          </div>
+          <div class="misc">
+            <div class="top-misc">IMDB Pro</div>
+            Get Info Entertainment Professionals Need
+          </div>
+          <div class="misc">
+            <div class="top-misc">Kindle Direct Publishing</div>
+            Indie Digital & Print Publishing Made Easy
+          </div>
+          <div class="misc">
+            <div class="top-misc">Prime Video Direct</div>
+            Video Distribution Made Easy
+          </div>
+          <div class="misc">
+            <div class="top-misc">ShopBop</div>
+            Designer Fashion Brands
+          </div>
+          <div class="misc">
+            <div class="top-misc">Woot!</div>
+            Deals and Shenanigans
+          </div>
+          <div class="misc">
+            <div class="top-misc">Zappos</div>
+            Shoes & Clothing
+          </div>
+          <div class="misc">
+            <div class="top-misc">Ring</div>
+            Shoes and Clothing
+          </div>
+          <div class="misc">
+            <div class="top-misc">eero WiFi</div>
+            Smart Home Security Systems
+          </div>
+          <div class="misc">
+            <div class="top-misc">Blink</div>
+            Stream 4K Video in Every Room
+          </div>
+          <div class="misc">
+            <div class="top-misc">Neighbors App</div>
+            Ship Orders Internationally
+          </div>
+          <div class="misc">
+            <div class="top-misc">Amazon Subsription Boxes</div>
+            Ship Orders Internationally
+          </div>
+          <div class="misc">
+            <div class="top-misc">PillPack</div>
+            Pharmacy Simplified
+          </div>
+        </div>
+      </div>
+
+      <div class="very-last-footer">
+        <div class="div-info">
+          <div class="last">Conditions of Use</div>
+          <div class="last">Privacy Note</div>
+          <div class="last">Consumer Health Data Privacy Disclosure</div>
+          <div class="last">Your Ads Privacy Choices</div>
+          <div class="last">
+            © 1996-2025, Amazon.com, Inc. or its affiliates.
+          </div>
+        </div>
+      </div>
+
+      <div class="developer-info">
+        <div class="inside-info">
+          <div class="dev-info01">
+            This is a Amazon Website Home Page UI Clone Build Using HTML and CSS
+            Only.
+          </div>
+          <div class="dev-info-2">
+            This shows my Proficiency in HTML & CSS, and abilty to use different
+            HTML & CSS Concepts for a Website UI.
+          </div>
+          <div class="dev-info3">
+            Developed By Yash Goyal. Connect to me -<a
+              class="dev-link"
+              target="_blank"
+              href="https://www.linkedin.com/in/yash-goyal-180556212/"
+            >
+              Linkedln</a
+            >, Mail - yashgoyal1310@gmail.com, Visit my
+            <a
+              class="dev-link"
+              target="_blank"
+              href="https://github.com/yash7961"
+            >
+              Github
+            </a>
+            Profile.
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
